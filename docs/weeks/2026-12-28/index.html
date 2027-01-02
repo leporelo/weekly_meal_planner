@@ -1,0 +1,1344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vegan Meal Plan – December 28 – January 03, 2027</title>
+    <style>
+:root {
+    --green-dark: #2d5016;
+    --green-mid: #4a7c23;
+    --green-light: #6ba33e;
+    --cream: #faf8f0;
+    --white: #ffffff;
+    --gray-light: #f5f5f5;
+    --gray-mid: #666666;
+    --gray-dark: #333333;
+    --shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    --shadow-hover: 0 4px 16px rgba(0, 0, 0, 0.12);
+    --radius: 12px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen,
+        Ubuntu, Cantarell, sans-serif;
+    background-color: var(--cream);
+    color: var(--gray-dark);
+    line-height: 1.6;
+    padding: 0;
+}
+
+header {
+    background: linear-gradient(135deg, var(--green-dark), var(--green-mid));
+    color: var(--white);
+    padding: 2rem 1.5rem;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 1.8rem;
+    margin-bottom: 0.3rem;
+    font-weight: 700;
+}
+
+header .date-range {
+    font-size: 1.1rem;
+    opacity: 0.9;
+}
+
+nav.day-nav {
+    background: var(--white);
+    padding: 1rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    justify-content: center;
+    border-bottom: 1px solid #e0e0e0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav.day-nav a {
+    color: var(--green-dark);
+    text-decoration: none;
+    padding: 0.4rem 0.8rem;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    transition: background 0.2s;
+}
+
+nav.day-nav a:hover {
+    background: var(--gray-light);
+}
+
+main {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 1.5rem;
+}
+
+.day-section {
+    margin-bottom: 2.5rem;
+}
+
+.day-section h2 {
+    color: var(--green-dark);
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid var(--green-light);
+}
+
+.meal-label {
+    font-size: 0.8rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--green-mid);
+    margin-bottom: 0.4rem;
+}
+
+.recipe-card {
+    background: var(--white);
+    border-radius: var(--radius);
+    padding: 1.2rem;
+    margin-bottom: 1rem;
+    box-shadow: var(--shadow);
+    transition: box-shadow 0.2s;
+}
+
+.recipe-card:hover {
+    box-shadow: var(--shadow-hover);
+}
+
+.recipe-card h3 {
+    font-size: 1.1rem;
+    color: var(--gray-dark);
+    margin-bottom: 0.5rem;
+}
+
+.recipe-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    font-size: 0.85rem;
+    color: var(--gray-mid);
+    margin-bottom: 0.7rem;
+}
+
+.recipe-meta span {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+}
+
+.servings-list {
+    font-size: 0.9rem;
+    margin-bottom: 0.8rem;
+    padding: 0.5rem 0.8rem;
+    background: var(--gray-light);
+    border-radius: 6px;
+}
+
+.servings-list .person {
+    display: inline-block;
+    margin-right: 1rem;
+}
+
+.servings-list .person strong {
+    color: var(--green-dark);
+}
+
+details {
+    margin-top: 0.5rem;
+}
+
+details summary {
+    cursor: pointer;
+    font-weight: 500;
+    font-size: 0.9rem;
+    color: var(--green-mid);
+    padding: 0.3rem 0;
+    user-select: none;
+}
+
+details summary:hover {
+    color: var(--green-dark);
+}
+
+details .content {
+    padding: 0.8rem 0;
+    font-size: 0.9rem;
+}
+
+details .content ul {
+    list-style: none;
+    padding: 0;
+}
+
+details .content ul li {
+    padding: 0.2rem 0;
+    padding-left: 1rem;
+    position: relative;
+}
+
+details .content ul li::before {
+    content: "•";
+    position: absolute;
+    left: 0;
+    color: var(--green-light);
+}
+
+details .content .instructions {
+    white-space: pre-line;
+    line-height: 1.7;
+}
+
+.grocery-section {
+    margin-top: 3rem;
+    padding-top: 2rem;
+    border-top: 2px solid var(--green-light);
+}
+
+.grocery-section h2 {
+    color: var(--green-dark);
+    font-size: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.grocery-category {
+    margin-bottom: 1.5rem;
+}
+
+.grocery-category h3 {
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--green-mid);
+    margin-bottom: 0.5rem;
+    text-transform: capitalize;
+}
+
+.grocery-category ul {
+    list-style: none;
+    padding: 0;
+}
+
+.grocery-category ul li {
+    padding: 0.25rem 0 0.25rem 1rem;
+    position: relative;
+    font-size: 0.9rem;
+}
+
+.grocery-category ul li::before {
+    content: "▪";
+    position: absolute;
+    left: 0;
+    color: var(--green-light);
+}
+
+.archive-link {
+    text-align: center;
+    margin-top: 2rem;
+    padding: 1rem;
+}
+
+.archive-link a {
+    color: var(--green-dark);
+    font-weight: 500;
+    text-decoration: none;
+    border-bottom: 1px solid var(--green-light);
+    padding-bottom: 2px;
+}
+
+.archive-link a:hover {
+    color: var(--green-mid);
+}
+
+footer {
+    text-align: center;
+    padding: 2rem 1rem;
+    font-size: 0.8rem;
+    color: var(--gray-mid);
+}
+
+/* Archive page */
+.archive-list {
+    list-style: none;
+    padding: 0;
+}
+
+.archive-list li {
+    margin-bottom: 0.8rem;
+}
+
+.archive-list a {
+    display: block;
+    background: var(--white);
+    padding: 1rem 1.2rem;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    color: var(--green-dark);
+    text-decoration: none;
+    font-weight: 500;
+    transition: box-shadow 0.2s, transform 0.2s;
+}
+
+.archive-list a:hover {
+    box-shadow: var(--shadow-hover);
+    transform: translateY(-1px);
+}
+
+/* Mobile responsive */
+@media (max-width: 600px) {
+    header {
+        padding: 1.5rem 1rem;
+    }
+
+    header h1 {
+        font-size: 1.4rem;
+    }
+
+    main {
+        padding: 1rem;
+    }
+
+    .recipe-meta {
+        flex-direction: column;
+        gap: 0.3rem;
+    }
+
+    nav.day-nav {
+        padding: 0.7rem;
+        gap: 0.3rem;
+    }
+
+    nav.day-nav a {
+        font-size: 0.8rem;
+        padding: 0.3rem 0.6rem;
+    }
+}
+</style>
+</head>
+<body>
+<header>
+  <h1>🌱 Weekly Vegan Meal Plan</h1>
+  <div class="date-range">December 28 – January 03, 2027</div>
+</header>
+<nav class="day-nav">
+  <a href="#monday">Mon</a>
+  <a href="#tuesday">Tue</a>
+  <a href="#wednesday">Wed</a>
+  <a href="#thursday">Thu</a>
+  <a href="#friday">Fri</a>
+  <a href="#saturday">Sat</a>
+  <a href="#sunday">Sun</a>
+</nav>
+<main>
+<section class="day-section" id="monday">
+  <h2>Monday</h2>
+  <div class="meal-label">breakfast</div>
+  <div class="recipe-card">
+    <h3>High-Protein Spiced Tofu &amp; Quinoa Breakfast Power Bowl</h3>
+    <div class="recipe-meta">
+      <span>🥜 32g protein/serving</span>
+      <span>🔪 10 min prep</span>
+      <span>🔥 12 min cook</span>
+    </div>
+    <div class="servings-list">
+      <span class="person"><strong>David</strong>: 2.0 servings</span>
+      <span class="person"><strong>Baska</strong>: 1.6 servings</span>
+    </div>
+    <details>
+      <summary>Ingredients</summary>
+      <div class="content">
+        <ul>
+          <li>300 g firm tofu</li>
+          <li>200 g cooked quinoa</li>
+          <li>100 g spinach</li>
+          <li>30 g nutritional yeast</li>
+          <li>1 tsp turmeric powder</li>
+          <li>1 tbsp olive oil</li>
+        </ul>
+      </div>
+    </details>
+    <details>
+      <summary>Instructions</summary>
+      <div class="content">
+        <div class="instructions">First, press the firm tofu with a clean towel to remove excess moisture, then crumble it into bite-sized pieces using a fork. Heat olive oil in a non-stick skillet over medium heat for 2 minutes. Add the crumbled tofu, turmeric powder, and nutritional yeast, stirring well to coat. Sauté the tofu mixture for 8 to 10 minutes until lightly browned and heated through. In a separate saucepan, warm the cooked quinoa and fresh spinach together for 3 minutes until the spinach is wilted. Divide the warm quinoa and spinach base evenly between two bowls, then top each with the spiced scrambled tofu. Serve immediately while hot.</div>
+      </div>
+    </details>
+  </div>
+  <div class="meal-label">lunch</div>
+  <div class="recipe-card">
+    <h3>High-Protein Seitan &amp; Green Lentil Power Grain Bowl</h3>
+    <div class="recipe-meta">
+      <span>🥜 48g protein/serving</span>
+      <span>🔪 5 min prep</span>
+      <span>🔥 10 min cook</span>
+    </div>
+    <div class="servings-list">
+      <span class="person"><strong>David</strong>: 2.0 servings</span>
+      <span class="person"><strong>Baska</strong>: 1.6 servings</span>
+    </div>
+    <details>
+      <summary>Ingredients</summary>
+      <div class="content">
+        <ul>
+          <li>250 g seitan</li>
+          <li>200 g cooked green lentils</li>
+          <li>200 g cooked brown rice</li>
+          <li>2 tbsp tahini</li>
+          <li>1 tbsp lemon juice</li>
+          <li>2 tbsp water</li>
+        </ul>
+      </div>
+    </details>
+    <details>
+      <summary>Instructions</summary>
+      <div class="content">
+        <div class="instructions">Slice the seitan into thin strips. Heat a skillet over medium heat for 2 minutes and sear the seitan strips for 6 to 8 minutes until golden brown and slightly crispy on the edges. In a small bowl, whisk together the tahini, lemon juice, and water until a smooth dressing forms. In a medium saucepan, combine the cooked green lentils and cooked brown rice, warming them over medium-low heat for 5 minutes. Divide the warm rice and lentil mixture into two serving bowls. Top each bowl with the seitan strips and drizzle the tahini dressing evenly over the top before serving.</div>
+      </div>
+    </details>
+  </div>
+  <div class="meal-label">dinner</div>
+  <div class="recipe-card">
+    <h3>High-Protein Smoky Tempeh &amp; Butter Bean Tuscan Skillet</h3>
+    <div class="recipe-meta">
+      <span>🥜 40g protein/serving</span>
+      <span>🔪 10 min prep</span>
+      <span>🔥 18 min cook</span>
+    </div>
+    <div class="servings-list">
+      <span class="person"><strong>David</strong>: 2.0 servings</span>
+      <span class="person"><strong>Baska</strong>: 1.6 servings</span>
+    </div>
+    <details>
+      <summary>Ingredients</summary>
+      <div class="content">
+        <ul>
+          <li>250 g tempeh</li>
+          <li>300 g butter beans</li>
+          <li>200 g crushed tomatoes</li>
+          <li>100 g kale</li>
+          <li>1 tsp smoked paprika</li>
+          <li>1 tbsp olive oil</li>
+        </ul>
+      </div>
+    </details>
+    <details>
+      <summary>Instructions</summary>
+      <div class="content">
+        <div class="instructions">Cut the tempeh into small cubes. Heat olive oil in a large skillet over medium heat, add the tempeh cubes, and sprinkle with smoked paprika. Sauté the tempeh for 6 to 8 minutes until golden and browned. Add the butter beans, crushed tomatoes, and chopped kale to the skillet. Stir everything together and reduce heat to low, simmering for 10 minutes until the kale is tender and the sauce has thickened. Spoon the hot Tuscan skillet mixture evenly into two bowls and serve warm.</div>
+      </div>
+    </details>
+  </div>
+  <div class="meal-label">Snack</div>
+  <div class="recipe-card">
+    <h3>Bryan Johnson Blueprint Protein Post-Workout Shake</h3>
+    <div class="recipe-meta">
+      <span>🥜 31g protein/serving</span>
+      <span>🔪 3 min prep</span>
+      <span>🔥 1 min cook</span>
+    </div>
+    <div class="servings-list">
+      <span class="person"><strong>David</strong>: 2.0 servings</span>
+      <span class="person"><strong>Baska</strong>: 1.6 servings</span>
+    </div>
+    <details>
+      <summary>Ingredients</summary>
+      <div class="content">
+        <ul>
+          <li>80 g Bryan Johnson Blueprint Protein powder</li>
+          <li>400 ml oat milk</li>
+          <li>20 g chia seeds</li>
+        </ul>
+      </div>
+    </details>
+    <details>
+      <summary>Instructions</summary>
+      <div class="content">
+        <div class="instructions">Add the oat milk, Bryan Johnson Blueprint Protein powder, and chia seeds into a blender. Blend on high speed for 45 seconds until completely smooth and creamy. Pour the mixture into two glasses and serve immediately as a high-protein post-workout snack.</div>
+      </div>
+    </details>
+  </div>
+</section>
+<section class="day-section" id="tuesday">
+  <h2>Tuesday</h2>
+  <div class="meal-label">breakfast</div>
+  <div class="recipe-card">
+    <h3>High-Protein Seitan &amp; Spiced Millet Breakfast Bowl</h3>
+    <div class="recipe-meta">
+      <span>🥜 52.5g protein/serving</span>
+      <span>🔪 10 min prep</span>
+      <span>🔥 20 min cook</span>
+    </div>
+    <div class="servings-list">
+      <span class="person"><strong>David</strong>: 2.0 servings</span>
+      <span class="person"><strong>Baska</strong>: 1.6 servings</span>
+    </div>
+    <details>
+      <summary>Ingredients</summary>
+      <div class="content">
+        <ul>
+          <li>1 cup millet</li>
+          <li>2 cup water</li>
+          <li>300 g seitan</li>
+          <li>1 tsp ground cumin</li>
+          <li>1 tsp smoked paprika</li>
+          <li>2 tbsp olive oil</li>
+          <li>100 g baby spinach</li>
+          <li>4 tbsp hemp seeds</li>
+        </ul>
+      </div>
+    </details>
+    <details>
+      <summary>Instructions</summary>
+      <div class="content">
+        <div class="instructions">Rinse the millet thoroughly in a fine-mesh strainer. In a medium saucepan, combine the millet and water, bring to a boil, then reduce heat to low, cover, and simmer for 20 minutes until water is absorbed and millet is fluffy. Meanwhile, dice the seitan into bite-sized cubes. Heat olive oil in a skillet over medium heat, add the seitan cubes, ground cumin, and smoked paprika, and sauté for 8 to 10 minutes until lightly browned and crispy. Add the baby spinach to the skillet during the last 2 minutes of cooking, stirring until wilted. Divide the cooked millet evenly between two bowls, top with the spiced seitan and wilted spinach mixture, and garnish each bowl with 2 tablespoons of hemp seeds before serving.</div>
+      </div>
+    </details>
+  </div>
+  <div class="meal-label">lunch</div>
+  <div class="recipe-card">
+    <h3>High-Protein Marinated Tempeh &amp; Edamame Quinoa Salad Bowl</h3>
+    <div class="recipe-meta">
+      <span>🥜 54.0g protein/serving</span>
+      <span>🔪 15 min prep</span>
+      <span>🔥 15 min cook</span>
+    </div>
+    <div class="servings-list">
+      <span class="person"><strong>David</strong>: 2.0 servings</span>
+      <span class="person"><strong>Baska</strong>: 1.6 servings</span>
+    </div>
+    <details>
+      <summary>Ingredients</summary>
+      <div class="content">
+        <ul>
+          <li>1 cup quinoa</li>
+          <li>2 cup water</li>
+          <li>300 g tempeh</li>
+          <li>200 g shelled edamame</li>
+          <li>3 tbsp tamari</li>
+          <li>1 tbsp sesame oil</li>
+          <li>2 tbsp tahini</li>
+          <li>2 tbsp lemon juice</li>
+        </ul>
+      </div>
+    </details>
+    <details>
+      <summary>Instructions</summary>
+      <div class="content">
+        <div class="instructions">Rinse the quinoa and cook it in a pot with water according to package instructions (about 15 minutes), then fluff with a fork. Slice the tempeh into thin strips and steam it in a steamer basket for 10 minutes to remove bitterness. In a small bowl, whisk together tamari, sesame oil, and lemon juice, then toss the steamed tempeh strips in the marinade for 5 minutes. Heat a non-stick skillet over medium heat and pan-fry the marinated tempeh strips for 3 to 4 minutes per side until caramelized. Boil the shelled edamame in lightly salted water for 5 minutes, then drain. In a small bowl, whisk tahini with a splash of warm water to create a smooth dressing. Assemble the bowls by dividing the cooked quinoa, edamame, and glazed tempeh, then drizzle with the tahini dressing.</div>
+      </div>
+    </details>
+  </div>
+  <div class="meal-label">dinner</div>
+  <div class="recipe-card">
+    <h3>High-Protein Brown Lentil &amp; Walnut Hearty Skillet</h3>
+    <div class="recipe-meta">
+      <span>🥜 48.0g protein/serving</span>
+      <span>🔪 10 min prep</span>
+      <span>🔥 35 min cook</span>
+    </div>
+    <div class="servings-list">
+      <span class="person"><strong>David</strong>: 2.0 servings</span>
+      <span class="person"><strong>Baska</strong>: 1.6 servings</span>
+    </div>
+    <details>
+      <summary>Ingredients</summary>
+      <div class="content">
+        <ul>
+          <li>1 cup brown lentils</li>
+          <li>3 cup water</li>
+          <li>60 g walnuts</li>
+          <li>2 cup crushed tomatoes</li>
+          <li>1 tbsp olive oil</li>
+          <li>1 tsp dried oregano</li>
+          <li>4 tbsp nutritional yeast</li>
+        </ul>
+      </div>
+    </details>
+    <details>
+      <summary>Instructions</summary>
+      <div class="content">
+        <div class="instructions">Rinse the brown lentils thoroughly and place them in a pot with water. Bring to a boil, then reduce heat to low, cover, and simmer for 25 minutes until tender; drain any excess liquid. Finely chop the walnuts and toast them in a dry skillet over medium heat for 3 to 5 minutes until fragrant, being careful not to burn them. In a large skillet, heat the olive oil over medium heat, add the cooked lentils, crushed tomatoes, toasted walnuts, and dried oregano. Simmer the mixture for 10 minutes, stirring occasionally, until the sauce thickens and flavors meld together. Stir in the nutritional yeast until fully incorporated, divide between serving bowls, and serve hot.</div>
+      </div>
+    </details>
+  </div>
+  <div class="meal-label">Snack</div>
+  <div class="recipe-card">
+    <h3>Bryan Johnson Blueprint Protein Power Shake</h3>
+    <div class="recipe-meta">
+      <span>🥜 57.0g protein/serving</span>
+      <span>🔪 5 min prep</span>
+    </div>
+    <div class="servings-list">
+      <span class="person"><strong>David</strong>: 2.0 servings</span>
+      <span class="person"><strong>Baska</strong>: 1.6 servings</span>
+    </div>
+    <details>
+      <summary>Ingredients</summary>
+      <div class="content">
+        <ul>
+          <li>100 g Bryan Johnson Blueprint Protein (plant-based)</li>
+          <li>500 ml water</li>
+          <li>30 g pumpkin seeds</li>
+        </ul>
+      </div>
+    </details>
+    <details>
+      <summary>Instructions</summary>
+      <div class="content">
+        <div class="instructions">Measure the water into a shaker bottle or mixing container. Add the Bryan Johnson Blueprint Protein powder to the liquid. Shake vigorously for 30 to 45 seconds until the powder is completely dissolved and the mixture is smooth. Pour evenly into two glasses and serve alongside a small portion of pumpkin seeds for extra crunch and healthy fats.</div>
+      </div>
+    </details>
+  </div>
+</section>
+<section class="day-section" id="wednesday">
+  <h2>Wednesday</h2>
+  <div class="meal-label">breakfast</div>
+  <div class="recipe-card">
+    <h3>High-Protein Buckwheat &amp; Spiced Seitan Morning Power Bowl</h3>
+    <div class="recipe-meta">
+      <span>🥜 48.5g protein/serving</span>
+      <span>🔪 5 min prep</span>
+      <span>🔥 15 min cook</span>
+    </div>
+    <div class="servings-list">
+      <span class="person"><strong>David</strong>: 2.0 servings</span>
+      <span class="person"><strong>Baska</strong>: 1.6 servings</span>
+    </div>
+    <details>
+      <summary>Ingredients</summary>
+      <div class="content">
+        <ul>
+          <li>1 cup buckwheat groats</li>
+          <li>2 cup water</li>
+          <li>300 g seitan chunks</li>
+          <li>1 tsp ground cumin</li>
+          <li>1 tsp smoked paprika</li>
+          <li>2 tbsp olive oil</li>
+          <li>4 cup baby spinach</li>
+        </ul>
+      </div>
+    </details>
+    <details>
+      <summary>Instructions</summary>
+      <div class="content">
+        <div class="instructions">Rinse the buckwheat groats thoroughly in a fine-mesh strainer. Combine the rinsed buckwheat and 2 cups of water in a medium saucepan, bring to a boil, then reduce heat to low, cover, and simmer for 15 minutes until water is absorbed and groats are tender. In a separate skillet, heat 2 tablespoons of olive oil over medium-high heat and add the seitan chunks tossed with ground cumin and smoked paprika. Sauté the seitan for 6 to 8 minutes, stirring frequently until browned and slightly crispy on the edges. Add the baby spinach to the skillet during the final 2 minutes of cooking, stirring until wilted. Divide the cooked buckwheat evenly between two bowls and top each with the spiced seitan and wilted spinach mixture before serving.</div>
+      </div>
+    </details>
+  </div>
+  <div class="meal-label">lunch</div>
+  <div class="recipe-card">
+    <h3>High-Protein Baked Tofu &amp; Edamame Asian Grain Bowl</h3>
+    <div class="recipe-meta">
+      <span>🥜 52.0g protein/serving</span>
+      <span>🔪 10 min prep</span>
+      <span>🔥 25 min cook</span>
+    </div>
+    <div class="servings-list">
+      <span class="person"><strong>David</strong>: 2.0 servings</span>
+      <span class="person"><strong>Baska</strong>: 1.6 servings</span>
+    </div>
+    <details>
+      <summary>Ingredients</summary>
+      <div class="content">
+        <ul>
+          <li>350 g extra firm tofu</li>
+          <li>2 cup shelled edamame</li>
+          <li>1 cup quinoa</li>
+          <li>2 cup water</li>
+          <li>2 tbsp tamari soy sauce</li>
+          <li>1 tbsp sesame oil</li>
+          <li>1 tbsp rice vinegar</li>
+        </ul>
+      </div>
+    </details>
+    <details>
+      <summary>Instructions</summary>
+      <div class="content">
+        <div class="instructions">Preheat your oven to 200 degrees Celsius. Press excess moisture from the extra firm tofu and cut it into small cubes. Toss the tofu cubes with 1 tablespoon of tamari soy sauce and 1 tablespoon of sesame oil, then spread them evenly on a lined baking sheet. Bake the tofu for 25 minutes, flipping halfway through, until golden brown and firm. Meanwhile, combine 1 cup of quinoa and 2 cups of water in a pot, bring to a boil, cover, reduce heat to low, and simmer for 15 minutes. Steam the shelled edamame in a steamer basket for 5 minutes until tender. Whisk together the remaining tamari and rice vinegar to create a dressing. Assemble the bowls by dividing the cooked quinoa, baked tofu, and steamed edamame, then drizzle with the dressing before serving.</div>
+      </div>
+    </details>
+  </div>
+  <div class="meal-label">dinner</div>
+  <div class="recipe-card">
+    <h3>High-Protein Brown Lentil &amp; Walnut Mediterranean Skillet</h3>
+    <div class="recipe-meta">
+      <span>🥜 34.5g protein/serving</span>
+      <span>🔪 10 min prep</span>
+      <span>🔥 35 min cook</span>
+    </div>
+    <div class="servings-list">
+      <span class="person"><strong>David</strong>: 2.0 servings</span>
+      <span class="person"><strong>Baska</strong>: 1.6 servings</span>
+    </div>
+    <details>
+      <summary>Ingredients</summary>
+      <div class="content">
+        <ul>
+          <li>1 cup brown lentils</li>
+          <li>0.5 cup walnuts</li>
+          <li>2 cup crushed tomatoes</li>
+          <li>2 cup vegetable broth</li>
+          <li>1 tsp dried oregano</li>
+          <li>1 tbsp olive oil</li>
+          <li>3 cup kale</li>
+        </ul>
+      </div>
+    </details>
+    <details>
+      <summary>Instructions</summary>
+      <div class="content">
+        <div class="instructions">Rinse the brown lentils thoroughly under cold water. Finely chop the walnuts. Heat 1 tablespoon of olive oil in a large skillet over medium heat, add the chopped walnuts, and toast for 3 minutes until fragrant. Add the rinsed lentils, crushed tomatoes, vegetable broth, and dried oregano to the skillet, stirring to combine. Bring the mixture to a gentle boil, then cover with a lid, reduce heat to low, and simmer for 30 minutes until the lentils are tender and most of the liquid is absorbed. Remove the lid, stir in the chopped kale, and cook for an additional 4 to 5 minutes until the kale is wilted and tender. Spoon the warm lentil and walnut stew evenly into two serving bowls.</div>
+      </div>
+    </details>
+  </div>
+  <div class="meal-label">Snack</div>
+  <div class="recipe-card">
+    <h3>Bryan Johnson Blueprint Protein Post-Workout Shake</h3>
+    <div class="recipe-meta">
+      <span>🥜 52.0g protein/serving</span>
+      <span>🔪 2 min prep</span>
+    </div>
+    <div class="servings-list">
+      <span class="person"><strong>David</strong>: 1.0 servings</span>
+      <span class="person"><strong>Baska</strong>: 0.8 servings</span>
+    </div>
+    <details>
+      <summary>Ingredients</summary>
+      <div class="content">
+        <ul>
+          <li>50 g Bryan Johnson Blueprint Protein powder</li>
+          <li>350 ml water</li>
+        </ul>
+      </div>
+    </details>
+    <details>
+      <summary>Instructions</summary>
+      <div class="content">
+        <div class="instructions">Measure 50 grams of Bryan Johnson Blueprint Protein powder and add it to a shaker bottle containing 350 ml of cold water. Secure the lid tightly and shake vigorously for 30 seconds until the powder is completely dissolved and a smooth liquid consistency is achieved. Pour into a glass and consume immediately for optimal post-workout recovery.</div>
+      </div>
+    </details>
+  </div>
+</section>
+<section class="day-section" id="thursday">
+  <h2>Thursday</h2>
+  <div class="meal-label">breakfast</div>
+  <div class="recipe-card">
+    <h3>High-Protein Scrambled Tofu &amp; Chia Seed Morning Power Bowl</h3>
+    <div class="recipe-meta">
+      <span>🥜 42g protein/serving</span>
+      <span>🔪 10 min prep</span>
+      <span>🔥 10 min cook</span>
+    </div>
+    <div class="servings-list">
+      <span class="person"><strong>David</strong>: 2.0 servings</span>
+      <span class="person"><strong>Baska</strong>: 1.6 servings</span>
+    </div>
+    <details>
+      <summary>Ingredients</summary>
+      <div class="content">
+        <ul>
+          <li>400 g extra firm tofu</li>
+          <li>40 g chia seeds</li>
+          <li>30 g nutritional yeast</li>
+          <li>1 tsp turmeric powder</li>
+          <li>1 tbsp olive oil</li>
+          <li>100 g spinach</li>
+        </ul>
+      </div>
+    </details>
+    <details>
+      <summary>Instructions</summary>
+      <div class="content">
+        <div class="instructions">Drain the extra firm tofu and press out excess moisture using paper towels. Crumble the tofu into a medium bowl into small pieces resembling scrambled eggs. Heat olive oil in a non-stick skillet over medium heat, add the crumbled tofu, turmeric powder, and nutritional yeast, cooking for 5 to 7 minutes while stirring frequently. Stir in the fresh spinach and cook for another 2 minutes until wilted. Remove from heat and stir in the chia seeds evenly. Divide the mixture into two bowls and serve warm.</div>
+      </div>
+    </details>
+  </div>
+  <div class="meal-label">lunch</div>
+  <div class="recipe-card">
+    <h3>High-Protein Seitan &amp; Quinoa Southwestern Grain Bowl</h3>
+    <div class="recipe-meta">
+      <span>🥜 55g protein/serving</span>
+      <span>🔪 10 min prep</span>
+      <span>🔥 10 min cook</span>
+    </div>
+    <div class="servings-list">
+      <span class="person"><strong>David</strong>: 2.0 servings</span>
+      <span class="person"><strong>Baska</strong>: 1.6 servings</span>
+    </div>
+    <details>
+      <summary>Ingredients</summary>
+      <div class="content">
+        <ul>
+          <li>300 g seitan</li>
+          <li>200 g cooked quinoa</li>
+          <li>200 g black beans</li>
+          <li>1 tsp ground cumin</li>
+          <li>1 tbsp olive oil</li>
+          <li>2 tbsp lime juice</li>
+        </ul>
+      </div>
+    </details>
+    <details>
+      <summary>Instructions</summary>
+      <div class="content">
+        <div class="instructions">Dice the seitan into bite-sized cubes. Heat olive oil in a skillet over medium-high heat, add the seitan cubes and ground cumin, and sauté for 6 to 8 minutes until lightly browned and crispy. In a separate small pot, warm the black beans for 3 minutes. Divide the cooked quinoa evenly between two bowls as the base. Top each bowl with the warm black beans and the seasoned seitan cubes. Drizzle fresh lime juice over each bowl before tossing gently and serving.</div>
+      </div>
+    </details>
+  </div>
+  <div class="meal-label">dinner</div>
+  <div class="recipe-card">
+    <h3>High-Protein Brown Lentil &amp; Walnut Hearty Skillet Stew</h3>
+    <div class="recipe-meta">
+      <span>🥜 38g protein/serving</span>
+      <span>🔪 10 min prep</span>
+      <span>🔥 30 min cook</span>
+    </div>
+    <div class="servings-list">
+      <span class="person"><strong>David</strong>: 2.0 servings</span>
+      <span class="person"><strong>Baska</strong>: 1.6 servings</span>
+    </div>
+    <details>
+      <summary>Ingredients</summary>
+      <div class="content">
+        <ul>
+          <li>250 g brown lentils</li>
+          <li>50 g walnuts</li>
+          <li>300 g crushed tomatoes</li>
+          <li>400 ml vegetable broth</li>
+          <li>1 tsp smoked paprika</li>
+          <li>1 tbsp olive oil</li>
+        </ul>
+      </div>
+    </details>
+    <details>
+      <summary>Instructions</summary>
+      <div class="content">
+        <div class="instructions">Finely chop the walnuts. Heat olive oil in a large skillet or pot over medium heat, add the chopped walnuts, and toast for 3 minutes until fragrant. Add the rinsed brown lentils, crushed tomatoes, vegetable broth, and smoked paprika to the skillet. Bring the mixture to a gentle boil, then reduce heat to low, cover with a lid, and simmer for 25 to 30 minutes until the lentils are tender and the sauce has thickened. Ladle into bowls and serve hot.</div>
+      </div>
+    </details>
+  </div>
+  <div class="meal-label">Snack</div>
+  <div class="recipe-card">
+    <h3>Bryan Johnson Blueprint Protein Post-Workout Shake</h3>
+    <div class="recipe-meta">
+      <span>🥜 58g protein/serving</span>
+      <span>🔪 3 min prep</span>
+    </div>
+    <div class="servings-list">
+      <span class="person"><strong>David</strong>: 1.0 servings</span>
+      <span class="person"><strong>Baska</strong>: 0.8 servings</span>
+    </div>
+    <details>
+      <summary>Ingredients</summary>
+      <div class="content">
+        <ul>
+          <li>52 g Bryan Johnson Blueprint Protein</li>
+          <li>350 ml water</li>
+          <li>20 g hemp seeds</li>
+        </ul>
+      </div>
+    </details>
+    <details>
+      <summary>Instructions</summary>
+      <div class="content">
+        <div class="instructions">Add water, Bryan Johnson Blueprint Protein powder, and hemp seeds into a shaker bottle. Secure the lid tightly and shake vigorously for 30 to 45 seconds until completely smooth and well combined. Pour into a glass and consume immediately as a high-protein recovery drink.</div>
+      </div>
+    </details>
+  </div>
+</section>
+<section class="day-section" id="friday">
+  <h2>Friday</h2>
+  <div class="meal-label">breakfast</div>
+  <div class="recipe-card">
+    <h3>High-Protein Herbed Seitan &amp; Millet Morning Power Bowl</h3>
+    <div class="recipe-meta">
+      <span>🥜 48g protein/serving</span>
+      <span>🔪 5 min prep</span>
+      <span>🔥 15 min cook</span>
+    </div>
+    <div class="servings-list">
+      <span class="person"><strong>David</strong>: 2.0 servings</span>
+      <span class="person"><strong>Baska</strong>: 1.6 servings</span>
+    </div>
+    <details>
+      <summary>Ingredients</summary>
+      <div class="content">
+        <ul>
+          <li>2 cup cooked millet</li>
+          <li>250 g seitan</li>
+          <li>4 cup baby spinach</li>
+          <li>2 tbsp olive oil</li>
+          <li>4 tbsp nutritional yeast</li>
+        </ul>
+      </div>
+    </details>
+    <details>
+      <summary>Instructions</summary>
+      <div class="content">
+        <div class="instructions">Heat 1 tablespoon of olive oil in a large skillet over medium heat. Add the cubed seitan and pan-fry for 6 to 8 minutes until golden brown and slightly crispy, stirring occasionally. Add the baby spinach to the skillet and sauté for 2 minutes until wilted. Stir in the cooked millet directly into the skillet, heating everything through for another 3 minutes. Remove from heat, divide evenly between two bowls, and garnish each portion with 2 tablespoons of nutritional yeast for an extra boost of savory flavor and protein.</div>
+      </div>
+    </details>
+  </div>
+  <div class="meal-label">lunch</div>
+  <div class="recipe-card">
+    <h3>High-Protein Crispy Tofu &amp; Edamame Grain Bowl</h3>
+    <div class="recipe-meta">
+      <span>🥜 42g protein/serving</span>
+      <span>🔪 10 min prep</span>
+      <span>🔥 15 min cook</span>
+    </div>
+    <div class="servings-list">
+      <span class="person"><strong>David</strong>: 2.0 servings</span>
+      <span class="person"><strong>Baska</strong>: 1.6 servings</span>
+    </div>
+    <details>
+      <summary>Ingredients</summary>
+      <div class="content">
+        <ul>
+          <li>300 g extra firm tofu</li>
+          <li>2 cup shelled edamame</li>
+          <li>2 cup cooked quinoa</li>
+          <li>1 tbsp sesame oil</li>
+          <li>2 tbsp soy sauce</li>
+          <li>2 tbsp hemp seeds</li>
+        </ul>
+      </div>
+    </details>
+    <details>
+      <summary>Instructions</summary>
+      <div class="content">
+        <div class="instructions">Press the extra firm tofu to remove excess moisture, then cut it into bite-sized cubes. Heat sesame oil in a skillet over medium-high heat, add the tofu cubes, and pan-fry for 10 minutes, turning frequently until all sides are golden and crispy. Steam the shelled edamame for 4 minutes until tender. In two serving bowls, create a base of cooked quinoa, then top with the crispy tofu and steamed edamame. Drizzle soy sauce over each bowl and sprinkle with hemp seeds before serving.</div>
+      </div>
+    </details>
+  </div>
+  <div class="meal-label">dinner</div>
+  <div class="recipe-card">
+    <h3>High-Protein Brown Lentil &amp; Walnut Hearty Skillet</h3>
+    <div class="recipe-meta">
+      <span>🥜 34g protein/serving</span>
+      <span>🔪 5 min prep</span>
+      <span>🔥 16 min cook</span>
+    </div>
+    <div class="servings-list">
+      <span class="person"><strong>David</strong>: 2.0 servings</span>
+      <span class="person"><strong>Baska</strong>: 1.6 servings</span>
+    </div>
+    <details>
+      <summary>Ingredients</summary>
+      <div class="content">
+        <ul>
+          <li>2 cup cooked brown lentils</li>
+          <li>0.5 cup walnuts</li>
+          <li>1.5 cup crushed tomatoes</li>
+          <li>1 tbsp olive oil</li>
+          <li>1 tsp dried oregano</li>
+        </ul>
+      </div>
+    </details>
+    <details>
+      <summary>Instructions</summary>
+      <div class="content">
+        <div class="instructions">Finely chop the walnuts and toast them in a dry skillet over medium heat for 3 minutes until fragrant. Add olive oil and cooked brown lentils to the skillet, sautéing together for 3 minutes. Pour in the crushed tomatoes and dried oregano, reducing the heat to low. Simmer the mixture for 10 minutes, stirring occasionally, until the sauce thickens and flavors meld together. Divide the hearty lentil and walnut skillet evenly between two plates and serve warm.</div>
+      </div>
+    </details>
+  </div>
+  <div class="meal-label">Snack</div>
+  <div class="recipe-card">
+    <h3>Bryan Johnson Blueprint Protein Post-Workout Shake</h3>
+    <div class="recipe-meta">
+      <span>🥜 52g protein/serving</span>
+      <span>🔪 2 min prep</span>
+    </div>
+    <div class="servings-list">
+      <span class="person"><strong>David</strong>: 1.0 servings</span>
+      <span class="person"><strong>Baska</strong>: 0.8 servings</span>
+    </div>
+    <details>
+      <summary>Ingredients</summary>
+      <div class="content">
+        <ul>
+          <li>50 g Bryan Johnson Blueprint Protein</li>
+          <li>200 ml water</li>
+          <li>100 ml oat milk</li>
+        </ul>
+      </div>
+    </details>
+    <details>
+      <summary>Instructions</summary>
+      <div class="content">
+        <div class="instructions">Add water and oat milk to a shaker bottle, followed by the Bryan Johnson Blueprint Protein powder. Secure the lid tightly and shake vigorously for 30 seconds until the powder is completely dissolved and the mixture is smooth. Pour into a glass and consume immediately as a post-workout protein supplement.</div>
+      </div>
+    </details>
+  </div>
+</section>
+<section class="day-section" id="saturday">
+  <h2>Saturday</h2>
+  <div class="meal-label">breakfast</div>
+  <div class="recipe-card">
+    <h3>High-Protein Wild Rice &amp; Marinated Tempeh Breakfast Skillet</h3>
+    <div class="recipe-meta">
+      <span>🥜 38g protein/serving</span>
+      <span>🔪 10 min prep</span>
+      <span>🔥 15 min cook</span>
+    </div>
+    <div class="servings-list">
+      <span class="person"><strong>David</strong>: 2.0 servings</span>
+      <span class="person"><strong>Baska</strong>: 1.6 servings</span>
+    </div>
+    <details>
+      <summary>Ingredients</summary>
+      <div class="content">
+        <ul>
+          <li>300 g tempeh</li>
+          <li>250 g cooked wild rice</li>
+          <li>2 whole bell pepper</li>
+          <li>4 tbsp nutritional yeast</li>
+          <li>2 tbsp olive oil</li>
+        </ul>
+      </div>
+    </details>
+    <details>
+      <summary>Instructions</summary>
+      <div class="content">
+        <div class="instructions">Begin by dicing the tempeh and bell peppers into bite-sized pieces. Heat olive oil in a large skillet over medium heat, add the tempeh and bell peppers, and sauté for 8 to 10 minutes until the tempeh is golden brown and the peppers are tender. Stir in the pre-cooked wild rice and nutritional yeast, mixing thoroughly to combine all ingredients. Cook for an additional 4 to 5 minutes until heated completely through, season with desired spices, and divide evenly into two serving bowls.</div>
+      </div>
+    </details>
+  </div>
+  <div class="meal-label">lunch</div>
+  <div class="recipe-card">
+    <h3>High-Protein Seitan &amp; Black-Eyed Pea Southern Grain Bowl</h3>
+    <div class="recipe-meta">
+      <span>🥜 48g protein/serving</span>
+      <span>🔪 10 min prep</span>
+      <span>🔥 10 min cook</span>
+    </div>
+    <div class="servings-list">
+      <span class="person"><strong>David</strong>: 2.0 servings</span>
+      <span class="person"><strong>Baska</strong>: 1.6 servings</span>
+    </div>
+    <details>
+      <summary>Ingredients</summary>
+      <div class="content">
+        <ul>
+          <li>280 g seitan</li>
+          <li>240 g cooked black-eyed peas</li>
+          <li>150 g quinoa</li>
+          <li>100 g spinach</li>
+          <li>3 tbsp tahini</li>
+        </ul>
+      </div>
+    </details>
+    <details>
+      <summary>Instructions</summary>
+      <div class="content">
+        <div class="instructions">Prepare the quinoa according to package instructions if not already cooked. Slice the seitan into thin strips and pan-sear in a skillet over medium heat for 5 minutes until warm and slightly crisp. In two large bowls, create a base of cooked quinoa and fresh spinach. Top the bowls with the warmed seitan and rinsed black-eyed peas. Drizzle tahini evenly over each bowl as a dressing before serving.</div>
+      </div>
+    </details>
+  </div>
+  <div class="meal-label">dinner</div>
+  <div class="recipe-card">
+    <h3>High-Protein Hemp Seed &amp; White Bean Tuscan Power Skillet</h3>
+    <div class="recipe-meta">
+      <span>🥜 36g protein/serving</span>
+      <span>🔪 10 min prep</span>
+      <span>🔥 12 min cook</span>
+    </div>
+    <div class="servings-list">
+      <span class="person"><strong>David</strong>: 2.0 servings</span>
+      <span class="person"><strong>Baska</strong>: 1.6 servings</span>
+    </div>
+    <details>
+      <summary>Ingredients</summary>
+      <div class="content">
+        <ul>
+          <li>400 g cannellini beans</li>
+          <li>60 g hemp seeds</li>
+          <li>300 g diced tomatoes</li>
+          <li>2 whole zucchini</li>
+          <li>2 tsp garlic powder</li>
+        </ul>
+      </div>
+    </details>
+    <details>
+      <summary>Instructions</summary>
+      <div class="content">
+        <div class="instructions">Dice the zucchini into small cubes. In a large skillet, combine the cannednellini beans, diced tomatoes, diced zucchini, and garlic powder, bringing the mixture to a simmer over medium heat. Simmer for 10 to 12 minutes until the zucchini is tender and the sauce thickens slightly. Remove from heat and stir in the hemp seeds, allowing them to warm through. Divide the Tuscan skillet evenly into two bowls and serve warm.</div>
+      </div>
+    </details>
+  </div>
+  <div class="meal-label">Snack</div>
+  <div class="recipe-card">
+    <h3>Bryan Johnson Blueprint Protein Post-Workout Refuel Shake</h3>
+    <div class="recipe-meta">
+      <span>🥜 34g protein/serving</span>
+      <span>🔪 5 min prep</span>
+    </div>
+    <div class="servings-list">
+      <span class="person"><strong>David</strong>: 2.0 servings</span>
+      <span class="person"><strong>Baska</strong>: 1.6 servings</span>
+    </div>
+    <details>
+      <summary>Ingredients</summary>
+      <div class="content">
+        <ul>
+          <li>60 g Bryan Johnson Blueprint Protein</li>
+          <li>500 ml oat milk</li>
+          <li>30 g pumpkin seeds</li>
+        </ul>
+      </div>
+    </details>
+    <details>
+      <summary>Instructions</summary>
+      <div class="content">
+        <div class="instructions">Add the oat milk and Bryan Johnson Blueprint Protein powder into a blender. Blend on high speed for 30 to 45 seconds until completely smooth and frothy. Pour the shake into two glasses. Serve alongside a small handful of pumpkin seeds for extra crunch and protein.</div>
+      </div>
+    </details>
+  </div>
+</section>
+<section class="day-section" id="sunday">
+  <h2>Sunday</h2>
+  <div class="meal-label">breakfast</div>
+  <div class="recipe-card">
+    <h3>High-Protein Spiced Barley &amp; Scrambled Tofu Breakfast Skillet</h3>
+    <div class="recipe-meta">
+      <span>🥜 36g protein/serving</span>
+      <span>🔪 10 min prep</span>
+      <span>🔥 35 min cook</span>
+    </div>
+    <div class="servings-list">
+      <span class="person"><strong>David</strong>: 2.0 servings</span>
+      <span class="person"><strong>Baska</strong>: 1.6 servings</span>
+    </div>
+    <details>
+      <summary>Ingredients</summary>
+      <div class="content">
+        <ul>
+          <li>120 g pearled barley</li>
+          <li>300 g firm tofu</li>
+          <li>30 g nutritional yeast</li>
+          <li>1 tsp turmeric powder</li>
+          <li>1 tbsp olive oil</li>
+          <li>100 g baby spinach</li>
+          <li>300 ml water</li>
+        </ul>
+      </div>
+    </details>
+    <details>
+      <summary>Instructions</summary>
+      <div class="content">
+        <div class="instructions">Rinse the pearled barley under cold water. In a medium saucepan, combine the barley and 300 ml of water, bring to a boil, then cover, reduce heat to low, and simmer for 35 minutes until tender. Meanwhile, drain the firm tofu and crumble it by hand into a medium-sized bowl. Stir in the nutritional yeast and turmeric powder until evenly coated. Heat the olive oil in a large skillet over medium heat. Add the seasoned tofu scramble to the skillet and cook for 8 minutes, stirring frequently until lightly browned. Toss in the baby spinach and cook for 2 minutes until wilted. Finally, fold the cooked pearled barley directly into the skillet, mix thoroughly to combine all ingredients, heat for another 2 minutes, and divide equally into two serving bowls.</div>
+      </div>
+    </details>
+  </div>
+  <div class="meal-label">lunch</div>
+  <div class="recipe-card">
+    <h3>High-Protein Seitan &amp; Green Pea Japanese Grain Bowl</h3>
+    <div class="recipe-meta">
+      <span>🥜 54g protein/serving</span>
+      <span>🔪 10 min prep</span>
+      <span>🔥 40 min cook</span>
+    </div>
+    <div class="servings-list">
+      <span class="person"><strong>David</strong>: 2.0 servings</span>
+      <span class="person"><strong>Baska</strong>: 1.6 servings</span>
+    </div>
+    <details>
+      <summary>Ingredients</summary>
+      <div class="content">
+        <ul>
+          <li>250 g seitan</li>
+          <li>150 g edamame</li>
+          <li>120 g brown rice</li>
+          <li>2 tbsp soy sauce</li>
+          <li>1 tbsp sesame oil</li>
+          <li>300 ml water</li>
+        </ul>
+      </div>
+    </details>
+    <details>
+      <summary>Instructions</summary>
+      <div class="content">
+        <div class="instructions">Cook the brown rice in 300 ml of water in a covered pot over medium-low heat for 40 minutes until fluffy. While the rice cooks, slice the seitan into bite-sized strips and shell the edamame if not already shelled. Heat the sesame oil in a large skillet over medium-high heat. Add the seitan strips and cook for 6 minutes, turning occasionally until golden brown and slightly crispy. Add the edamame and soy sauce directly to the skillet, reducing heat to medium, and sauté everything together for 4 minutes until the edamame is tender and heated through. Assemble the bowls by creating a base of cooked brown rice, then top generously with the seitan and edamame mixture before serving.</div>
+      </div>
+    </details>
+  </div>
+  <div class="meal-label">dinner</div>
+  <div class="recipe-card">
+    <h3>High-Protein Tempeh &amp; Chickpea Moroccan Bowl</h3>
+    <div class="recipe-meta">
+      <span>🥜 44g protein/serving</span>
+      <span>🔪 10 min prep</span>
+      <span>🔥 15 min cook</span>
+    </div>
+    <div class="servings-list">
+      <span class="person"><strong>David</strong>: 2.0 servings</span>
+      <span class="person"><strong>Baska</strong>: 1.6 servings</span>
+    </div>
+    <details>
+      <summary>Ingredients</summary>
+      <div class="content">
+        <ul>
+          <li>250 g tempeh</li>
+          <li>240 g canned chickpeas</li>
+          <li>100 g quinoa</li>
+          <li>1 tsp cumin powder</li>
+          <li>1 tbsp olive oil</li>
+          <li>200 ml water</li>
+        </ul>
+      </div>
+    </details>
+    <details>
+      <summary>Instructions</summary>
+      <div class="content">
+        <div class="instructions">Rinse the quinoa thoroughly and combine it with 200 ml of water in a saucepan. Bring to a boil, cover, reduce heat to low, and simmer for 15 minutes until all water is absorbed and quinoa is fluffy. Cut the tempeh into small cubes and rinse and drain the canned chickpeas. Heat the olive oil in a large skillet over medium heat. Add the tempeh cubes and cumin powder, sautéing for 6 minutes until the tempeh begins to brown. Add the drained chickpeas to the skillet and continue to cook for 5 minutes, stirring frequently so the chickpeas are heated through and lightly roasted. Assemble the dinner by dividing the cooked quinoa between two bowls and topping with the warm spiced tempeh and chickpea mixture.</div>
+      </div>
+    </details>
+  </div>
+  <div class="meal-label">Snack</div>
+  <div class="recipe-card">
+    <h3>Bryan Johnson Blueprint Protein Post-Workout Shake</h3>
+    <div class="recipe-meta">
+      <span>🥜 52g protein/serving</span>
+      <span>🔪 3 min prep</span>
+    </div>
+    <div class="servings-list">
+      <span class="person"><strong>David</strong>: 2.0 servings</span>
+      <span class="person"><strong>Baska</strong>: 1.6 servings</span>
+    </div>
+    <details>
+      <summary>Ingredients</summary>
+      <div class="content">
+        <ul>
+          <li>80 g Bryan Johnson Blueprint Protein</li>
+          <li>500 ml oat milk</li>
+        </ul>
+      </div>
+    </details>
+    <details>
+      <summary>Instructions</summary>
+      <div class="content">
+        <div class="instructions">Measure out the oat milk and pour it directly into a blender pitcher. Add the Bryan Johnson Blueprint Protein powder to the liquid. Secure the blender lid tightly and blend on high speed for 30 to 45 seconds until completely smooth, frothy, and free of any lumps. Pour the resulting protein shake evenly into two tall glasses and consume immediately for optimal recovery.</div>
+      </div>
+    </details>
+  </div>
+</section>
+<section class="grocery-section">
+  <h2>🛒 Grocery List (2 people)</h2>
+  <div class="grocery-category">
+    <h3>Condiments</h3>
+    <ul>
+      <li>nutritional yeast: 160.2 g</li>
+      <li>nutritional yeast: 320.4 ml</li>
+      <li>olive oil: 480.6 ml</li>
+      <li>sesame oil: 106.8 ml</li>
+      <li>soy sauce: 106.8 ml</li>
+      <li>tamari: 80.1 ml</li>
+    </ul>
+  </div>
+  <div class="grocery-category">
+    <h3>Grains</h3>
+    <ul>
+      <li>brown rice: 213.6 g</li>
+      <li>millet: 421.1 ml</li>
+      <li>quinoa: 445.0 g</li>
+      <li>quinoa: 842.3 ml</li>
+    </ul>
+  </div>
+  <div class="grocery-category">
+    <h3>Legumes</h3>
+    <ul>
+      <li>black beans: 356.0 g</li>
+      <li>cannellini beans: 712.0 g</li>
+      <li>edamame: 267.0 g</li>
+      <li>seitan: 2901.4 g</li>
+      <li>tempeh: 1958.0 g</li>
+    </ul>
+  </div>
+  <div class="grocery-category">
+    <h3>Nuts And Seeds</h3>
+    <ul>
+      <li>chia seeds: 106.8 g</li>
+      <li>hemp seeds: 142.4 g</li>
+      <li>hemp seeds: 160.2 ml</li>
+      <li>pumpkin seeds: 106.8 g</li>
+      <li>tahini: 186.9 ml</li>
+      <li>walnuts: 195.8 g</li>
+      <li>walnuts: 421.1 ml</li>
+    </ul>
+  </div>
+  <div class="grocery-category">
+    <h3>Other</h3>
+    <ul>
+      <li>baby spinach: 356.0 g</li>
+      <li>baby spinach: 3369.0 ml</li>
+      <li>brown lentils: 445.0 g</li>
+      <li>brown lentils: 842.3 ml</li>
+      <li>bryan johnson blueprint protein: 430.8 g</li>
+      <li>bryan johnson blueprint protein (plant-based): 178.0 g</li>
+      <li>bryan johnson blueprint protein powder: 231.4 g</li>
+      <li>buckwheat groats: 421.1 ml</li>
+      <li>butter beans: 534.0 g</li>
+      <li>canned chickpeas: 427.2 g</li>
+      <li>cooked black-eyed peas: 427.2 g</li>
+      <li>cooked brown lentils: 842.3 ml</li>
+      <li>cooked brown rice: 356.0 g</li>
+      <li>cooked green lentils: 356.0 g</li>
+      <li>cooked millet: 842.3 ml</li>
+      <li>cooked quinoa: 712.0 g</li>
+      <li>cooked quinoa: 842.3 ml</li>
+      <li>cooked wild rice: 445.0 g</li>
+      <li>crushed tomatoes: 890.0 g</li>
+      <li>crushed tomatoes: 2316.2 ml</li>
+      <li>cumin powder: 8.9 ml</li>
+      <li>diced tomatoes: 534.0 g</li>
+      <li>dried oregano: 26.7 ml</li>
+      <li>extra firm tofu: 1869.0 g</li>
+      <li>firm tofu: 1068.0 g</li>
+      <li>garlic powder: 17.8 ml</li>
+      <li>ground cumin: 26.7 ml</li>
+      <li>lemon juice: 80.1 ml</li>
+      <li>lime juice: 53.4 ml</li>
+      <li>oat milk: 2670.0 ml</li>
+      <li>pearled barley: 213.6 g</li>
+      <li>rice vinegar: 26.7 ml</li>
+      <li>seitan chunks: 534.0 g</li>
+      <li>shelled edamame: 356.0 g</li>
+      <li>shelled edamame: 1684.5 ml</li>
+      <li>smoked paprika: 35.6 ml</li>
+      <li>tamari soy sauce: 53.4 ml</li>
+      <li>turmeric powder: 26.7 ml</li>
+      <li>vegetable broth: 1554.3 ml</li>
+      <li>water: 8601.8 ml</li>
+    </ul>
+  </div>
+  <div class="grocery-category">
+    <h3>Produce</h3>
+    <ul>
+      <li>bell pepper: 3.6 whole</li>
+      <li>kale: 178.0 g</li>
+      <li>kale: 1263.4 ml</li>
+      <li>spinach: 534.0 g</li>
+      <li>zucchini: 3.6 whole</li>
+    </ul>
+  </div>
+</section>
+<div class="archive-link">
+  <a href="../../index.html">← Current Week</a> · 
+  <a href="../../archive.html">Archive</a>
+</div>
+</main>
+<footer>Generated by Vegan Meal Planner</footer>
+</body>
+</html>
